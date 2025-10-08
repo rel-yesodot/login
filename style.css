@@ -43,3 +43,7 @@ body {
   margin-top: 20px;
 }
 
+.input-box input {
+  width: 100%;
+}
+
