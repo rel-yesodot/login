@@ -35,3 +35,11 @@ body {
 .login-title {
   margin-bottom: 16px;
 }
+
+.input-box {
+  display: flex;
+  width: 100%;
+  position: relative;
+  margin-top: 20px;
+}
+
