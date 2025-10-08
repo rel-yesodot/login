@@ -45,6 +45,14 @@ body {
 
 .input-box input {
   width: 100%;
+  padding: 10px 16px 10px 38px;
+  border-radius: 99px;
+  border: none;
+  outline: none;
+  background: rgb(255, 255, 255, 0.1);
+  font-weight: 500;
+  color: white;
+  caret-color: white;
 }
 
 .input-box i {
