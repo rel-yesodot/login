@@ -73,3 +73,7 @@ body {
   color: rgb(255, 255, 255, 0.75);
   font-size: 18px;
 }
+
+.input-box input:focus + i {
+  color: white;
+}
