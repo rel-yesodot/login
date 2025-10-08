@@ -55,6 +55,10 @@ body {
   caret-color: white;
 }
 
+.input-box input::placeholder {
+  color: rgb(255, 255, 255, 0.75);
+}
+
 .input-box i {
   position: absolute;
   top: 50%;
