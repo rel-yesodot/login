@@ -103,6 +103,10 @@ body {
 .forget-password {
   color: white;
   text-decoration: none;
+
+  :hover {
+    text-decoration: underline;
+  }
 }
 
 .login-button {
@@ -121,7 +125,7 @@ body {
 .dont-have-an-account {
   font-weight: normal;
   margin-top: 12px;
-  
+
   a {
     text-decoration: none;
     color: white;
