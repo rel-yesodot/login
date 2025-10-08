@@ -93,3 +93,8 @@ body {
 .remember-forget-box h5 {
   font-weight: normal;
 }
+
+.remember-me {
+  display: flex;
+  gap: 8px;
+}
