@@ -89,3 +89,7 @@ body {
   margin-top: 16px;
   justify-content: space-between;
 }
+
+.remember-forget-box h5 {
+  font-weight: normal;
+}
