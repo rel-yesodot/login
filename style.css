@@ -65,6 +65,10 @@ body {
   color: rgb(255, 255, 255, 0.75);
 }
 
+.input-box input::-ms-reveal {
+  filter: invert(100%);
+}
+
 .input-box i {
   position: absolute;
   top: 50%;
