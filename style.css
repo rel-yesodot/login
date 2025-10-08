@@ -47,3 +47,8 @@ body {
   width: 100%;
 }
 
+.input-box i {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+}
