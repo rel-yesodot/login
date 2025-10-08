@@ -59,4 +59,7 @@ body {
   position: absolute;
   top: 50%;
   transform: translateY(-50%);
+  left: 14px;
+  color: rgb(255, 255, 255, 0.75);
+  font-size: 18px;
 }
