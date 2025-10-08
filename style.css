@@ -82,3 +82,10 @@ body {
 .input-box input:focus + i {
   color: white;
 }
+
+.remember-forget-box {
+  display: flex;
+  width: 100%;
+  margin-top: 16px;
+  justify-content: space-between;
+}
