@@ -103,3 +103,16 @@ body {
   color: white;
   text-decoration: none;
 }
+
+.login-button {
+  width: 100%;
+  margin-top: 24px;
+  padding: 10px 0;
+  border: none;
+  border-radius: 99px;
+  background-color: #32d591;
+  color: white;
+  font-weight: bold;
+  font-size: 15px;
+  cursor: pointer;
+}
