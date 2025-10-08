@@ -120,6 +120,11 @@ body {
   font-weight: bold;
   font-size: 15px;
   cursor: pointer;
+  outline: solid 3px transparent;
+  transition: 0.1s;
+}
+.login-button:focus {
+  outline: solid 3px #32d5918a;
 }
 
 .dont-have-an-account {
